@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <XS_Summary>Сводка...</XS_Summary>
+  <XS_SummaryShort>Сводка</XS_SummaryShort>
+  <XS_XenotypeSummary>Сводка по ксенотипу</XS_XenotypeSummary>
+  <XS_Xenotype>Ксенотип</XS_Xenotype>
+  <XS_SummaryOf>Сводка: {0}</XS_SummaryOf>
+  <XS_SelectedGenesSummary>Сводка по выбранным генам</XS_SelectedGenesSummary>
+  <XS_Suppressed>Подавлено</XS_Suppressed>
+  <XS_Aptitudes>Предрасположенности</XS_Aptitudes>
+  <XS_Passions>Интересы</XS_Passions>
+  <XS_PassionAdd>Повышает интерес на один уровень</XS_PassionAdd>
+  <XS_PassionRemove>Полностью убирает интерес</XS_PassionRemove>
+  <XS_StatModifiers>Модификаторы характеристик</XS_StatModifiers>
+  <XS_Capacities>Функции организма</XS_Capacities>
+  <XS_DamageFactors>Множители урона</XS_DamageFactors>
+  <XS_DamageUnit>Урон: {0}</XS_DamageUnit>
+  <XS_PainOffset>Изменение боли</XS_PainOffset>
+  <XS_PainFactor>Множитель боли</XS_PainFactor>
+  <XS_FoodPoisoningChance>Вероятность пищевого отравления</XS_FoodPoisoningChance>
+  <XS_SocialFightChance>Вероятность драки</XS_SocialFightChance>
+  <XS_AggroMentalBreakChance>Вероятность агрессивного нервного срыва</XS_AggroMentalBreakChance>
+  <XS_PrisonBreakChance>Вероятность побега из заключения</XS_PrisonBreakChance>
+  <XS_RomanceChance>Вероятность романтических отношений</XS_RomanceChance>
+  <XS_LovinMTB>Средний интервал между занятиями любовью</XS_LovinMTB>
+  <XS_DailyResourceLoss>Ежедневная потеря ресурса</XS_DailyResourceLoss>
+  <XS_GlobalFactors>Общие множители</XS_GlobalFactors>
+  <XS_ChemicalEffects>Действие веществ</XS_ChemicalEffects>
+  <XS_OverdoseChance>Вероятность передозировки ({0})</XS_OverdoseChance>
+  <XS_ToleranceBuildup>Развитие привыкания ({0})</XS_ToleranceBuildup>
+  <XS_SpecialEffects>Особые эффекты и невосприимчивость</XS_SpecialEffects>
+  <XS_ToxGasImmunity>Невосприимчивость к токсичному газу</XS_ToxGasImmunity>
+  <XS_VacuumBurnImmunity>Невосприимчивость к вакуумным ожогам</XS_VacuumBurnImmunity>
+  <XS_IgnoreDarkness>Не испытывает неудобств в темноте</XS_IgnoreDarkness>
+  <XS_Sterilized>Бесплодие</XS_Sterilized>
+  <XS_PreventPermanentWounds>Предотвращает образование шрамов</XS_PreventPermanentWounds>
+  <XS_DontMindRawFood>Не возражает против сырой пищи</XS_DontMindRawFood>
+  <XS_ImmuneTo>Невосприимчивость: {0}</XS_ImmuneTo>
+  <XS_CausesImmunityTo>Даёт невосприимчивость: {0}</XS_CausesImmunityTo>
+  <XS_NeedsAndConditions>Потребности и состояния</XS_NeedsAndConditions>
+  <XS_AddsNeed>Добавляет потребность: {0}</XS_AddsNeed>
+  <XS_DisablesNeed>Устраняет потребность: {0}</XS_DisablesNeed>
+  <XS_GainedAbilities>Получаемые способности</XS_GainedAbilities>
+  <XS_Traits>Черты характера</XS_Traits>
+  <XS_Forced>Обязательно: {0}</XS_Forced>
+  <XS_SuppressedTrait>Подавлено: {0}</XS_SuppressedTrait>
+  <XS_WorkLimitations>Ограничения работы</XS_WorkLimitations>
+  <XS_Disabled>Отключено: {0}</XS_Disabled>
+  <XS_MoodAndThoughts>Настроение и мысли</XS_MoodAndThoughts>
+  <XS_Required>Требуется: {0}</XS_Required>
+  <XS_Removes>Убирает: {0}</XS_Removes>
+  <XS_Effects>Эффекты</XS_Effects>
+</LanguageData>
